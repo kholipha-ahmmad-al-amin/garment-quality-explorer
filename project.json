@@ -1,0 +1,17 @@
+{
+  "number": 519,
+  "name": "garment-quality-explorer",
+  "title": "Garment Quality Explorer",
+  "niche": "production defect investigation by batch",
+  "target_user": "manufacturing teams",
+  "primary_skill": "Python quality analytics",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for production defect investigation by batch.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain garment-quality addresses production defect investigation by batch; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 52,
+  "workflow_index": 9
+}
